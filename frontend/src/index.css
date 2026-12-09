@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  /* Corporate Primary & Accent */
+  --color-primary: #0B3D91;
+  --color-primary-hover: #082F70;
+  --color-accent: #1D5BB8;
+  --color-accent-soft: #EEF3FA;
+
+  /* Neutral Grays & Surfaces */
+  --bg-canvas: #F5F7FA;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F0F3F7;
+  --color-border: #DCE2EA;
+  --color-border-strong: #C4CDD9;
+
+  /* Typography */
+  --color-text: #111827;
+  --color-text-secondary: #4B5563;
+  --color-muted: #6B7280;
+
+  /* Semantic Status Colors */
+  --status-success-text: #166534;
+  --status-success-bg: #ECFDF3;
+  --status-success-border: #BBF7D0;
+
+  --status-warning-text: #92400E;
+  --status-warning-bg: #FFFBEB;
+  --status-warning-border: #FDE68A;
+
+  --status-error-text: #991B1B;
+  --status-error-bg: #FEF2F2;
+  --status-error-border: #FECACA;
+
+  --status-info-text: #0B3D91;
+  --status-info-bg: #EFF6FF;
+  --status-info-border: #BFDBFE;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-popover: 0 8px 24px -4px rgba(15, 23, 42, 0.12), 0 2px 6px -1px rgba(15, 23, 42, 0.06);
+}
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    background-color: var(--bg-canvas);
+    color: var(--color-text);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--color-text);
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+  }
+}
+
+/* Minimal, subtle view fade (150ms) */
+@keyframes subtleFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-subtle {
+  animation: subtleFade 180ms ease-out both;
+}
+
+/* Neutral scrollbar */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
